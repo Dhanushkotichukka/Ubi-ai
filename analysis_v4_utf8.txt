@@ -1,0 +1,70 @@
+﻿Analyzing ubi...                                                
+
+   info - 'FutureProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\core\data\database\isar_provider.g.dart:22:27 - deprecated_member_use
+warning - Unused import: '../../features/voice/data/datasources/voice_service.dart' - lib\core\services\action_executor.dart:4:8 - unused_import
+warning - Unused import: 'command_service.dart' - lib\core\services\action_executor.dart:10:8 - unused_import
+warning - Unused import: '../../features/chat/presentation/pages/chat_history_page.dart' - lib\core\services\action_executor.dart:15:8 - unused_import
+warning - The value of the field '_notificationService' isn't used - lib\core\services\action_executor.dart:22:29 - unused_field
+   info - The constant name 'UBI_MASTER_SYSTEM_PROMPT' isn't a lowerCamelCase identifier - lib\core\services\action_executor.dart:26:23 - constant_identifier_names
+   info - Use interpolation to compose strings and values - lib\core\services\action_executor.dart:216:24 - prefer_interpolation_to_compose_strings
+   info - Use interpolation to compose strings and values - lib\core\services\action_executor.dart:234:25 - prefer_interpolation_to_compose_strings
+warning - Unused import: '../../features/memory/presentation/providers/memory_provider.dart' - lib\core\services\command_service.dart:5:8 - unused_import
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\core\services\command_service.g.dart:23:29 - deprecated_member_use
+   info - 'ProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\core\services\security_service.g.dart:23:30 - deprecated_member_use
+warning - The value of the local variable 'conversationRepo' isn't used - lib\core\services\service_providers.dart:31:9 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\core\services\session_service.dart:35:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\session_service.dart:37:7 - avoid_print
+warning - The value of the local variable 'userId' isn't used - lib\core\services\supabase_memory_service.dart:50:13 - unused_local_variable
+warning - The value of the local variable 'userId' isn't used - lib\core\services\supabase_memory_service.dart:84:13 - unused_local_variable
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:13:9 - deprecated_member_use
+   info - The type parameter name 'Type' matches a visible type name - lib\core\usecases\usecase.dart:4:24 - avoid_types_as_parameter_names
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\ai_processing\data\datasources\ai_service.g.dart:22:24 - deprecated_member_use
+warning - Unused import: '../../../memory/presentation/providers/memory_provider.dart' - lib\features\ai_processing\presentation\providers\conversation_provider.dart:3:8 - unused_import
+   info - 'AutoDisposeFutureProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\ai_processing\presentation\providers\conversation_provider.g.dart:26:7 - deprecated_member_use
+warning - Unused import: '../../../ai_processing/data/datasources/ai_service.dart' - lib\features\assistant\presentation\providers\assistant_provider.dart:5:8 - unused_import
+warning - Unused import: '../../../ai_processing/presentation/providers/conversation_provider.dart' - lib\features\assistant\presentation\providers\assistant_provider.dart:6:8 - unused_import
+warning - Unused import: '../../../../core/services/command_service.dart' - lib\features\assistant\presentation\providers\assistant_provider.dart:7:8 - unused_import
+warning - Unused import: '../../../../core/globals.dart' - lib\features\assistant\presentation\providers\assistant_provider.dart:13:8 - unused_import
+warning - The value of the field '_lastSpeechTime' isn't used - lib\features\assistant\presentation\providers\assistant_provider.dart:28:13 - unused_field
+   info - The private field _restartCount could be 'final' - lib\features\assistant\presentation\providers\assistant_provider.dart:29:7 - prefer_final_fields
+warning - The value of the field '_restartCount' isn't used - lib\features\assistant\presentation\providers\assistant_provider.dart:29:7 - unused_field
+warning - The value of the local variable 'fullTranscript' isn't used - lib\features\assistant\presentation\providers\assistant_provider.dart:149:12 - unused_local_variable
+warning - The value of the local variable 'lastSpeechTime' isn't used - lib\features\assistant\presentation\providers\assistant_provider.dart:150:15 - unused_local_variable
+  error - There's no constant named 'speaking' in 'AssistantAnimationState' - lib\features\assistant\presentation\providers\assistant_provider.dart:231:66 - undefined_enum_constant
+   info - Statements in an if should be enclosed in a block - lib\features\assistant\presentation\providers\assistant_provider.dart:351:69 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\assistant\presentation\providers\assistant_provider.dart:358:67 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\assistant_overlay.dart:143:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\assistant_overlay.dart:147:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\assistant_overlay.dart:209:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\assistant_overlay.dart:212:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\pin_entry_overlay.dart:26:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\pin_entry_overlay.dart:34:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\presentation\widgets\pin_entry_overlay.dart:36:50 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\auth\presentation\providers\auth_provider.g.dart:25:35 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\auth\presentation\providers\auth_provider.g.dart:40:29 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\auth\presentation\providers\auth_provider.g.dart:55:31 - deprecated_member_use
+warning - Unused import: '../../../../core/services/supabase_memory_service.dart' - lib\features\chat\presentation\pages\chat_history_page.dart:4:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\features\chat\presentation\pages\chat_history_page.dart:48:33 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\chat\presentation\pages\chat_history_page.dart:49:42 - curly_braces_in_flow_control_structures
+   info - Unnecessary use of 'toList' in a spread - lib\features\chat\presentation\pages\chat_history_page.dart:81:23 - unnecessary_to_list_in_spreads
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\chat\presentation\screens\chat_screen.dart:161:39 - deprecated_member_use
+warning - Unused import: '../../../assistant/domain/entities/assistant_status.dart' - lib\features\home\presentation\screens\home_screen.dart:7:8 - unused_import
+warning - Unused import: '../../../../core/services/supabase_memory_service.dart' - lib\features\memory\presentation\pages\memories_page.dart:5:8 - unused_import
+warning - Unused import: '../../../../core/constants/constants.dart' - lib\features\memory\presentation\screens\memory_screen.dart:3:8 - unused_import
+warning - The declaration '_checkReminders' isn't referenced - lib\features\tasks\data\services\reminder_checker.dart:26:16 - unused_element
+warning - Unused import: '../../../../features/assistant/presentation/providers/assistant_provider.dart' - lib\features\tasks\presentation\providers\task_providers.dart:2:8 - unused_import
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\vault\presentation\providers\vault_provider.g.dart:26:7 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\vault\presentation\providers\vault_provider.g.dart:41:30 - deprecated_member_use
+warning - The value of the field '_isListeningActive' isn't used - lib\features\voice\data\datasources\voice_service.dart:16:8 - unused_field
+warning - The value of the field '_lastTimeoutCall' isn't used - lib\features\voice\data\datasources\voice_service.dart:17:13 - unused_field
+   info - 'partialResults' is deprecated and shouldn't be used. Use SpeechListenOptions.partialResults instead - lib\features\voice\data\datasources\voice_service.dart:125:11 - deprecated_member_use
+   info - 'cancelOnError' is deprecated and shouldn't be used. Use SpeechListenOptions.cancelOnError instead - lib\features\voice\data\datasources\voice_service.dart:126:11 - deprecated_member_use
+   info - 'listenMode' is deprecated and shouldn't be used. Use SpeechListenOptions.listenMode instead - lib\features\voice\data\datasources\voice_service.dart:127:11 - deprecated_member_use
+   info - 'ProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\voice\data\datasources\voice_service.g.dart:23:30 - deprecated_member_use
+warning - Unused import: 'core/services/service_providers.dart' - lib\main.dart:11:8 - unused_import
+  error - Target of URI doesn't exist: '../core/constants/ubi_colors.dart' - lib\shared\widgets\ubi_glass_card.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'UbiColors' - lib\shared\widgets\ubi_glass_card.dart:31:20 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\ubi_glass_card.dart:34:33 - deprecated_member_use
+  error - Undefined name 'UbiColors' - lib\shared\widgets\ubi_glass_card.dart:34:53 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets\ubi_glass_card.dart:39:35 - deprecated_member_use
+

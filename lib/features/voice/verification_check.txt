@@ -1,0 +1,7 @@
+
+// MANUAL CHECK
+// 1. VoiceService.dart -> pauseFor: 10s [OK]
+// 2. AssistantNotifier.dart -> No BuildContext [OK]
+// 3. AssistantNotifier.dart -> State Machine (Passive/Active) [OK]
+// 4. HomeScreen.dart -> init() [OK]
+// 5. AssistantOverlay.dart -> startPassiveListening() [OK]
